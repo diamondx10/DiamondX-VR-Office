@@ -1,0 +1,16 @@
+{
+  "meetings": [
+    {"id": 1, "title": "Họp khởi động DiamondX — phân công 4 mảng trading",
+     "happened_at": "2026-11-26T09:00", "room": "meeting",
+     "participants": ["Yuling Pan", "Kathy", "Yumi", "LJ", "Kel", "Rich"],
+     "summary": "Thống nhất DiamondX vận hành 4 mảng: Forex, XAUUSD, Crypto, Chứng khoán."},
+    {"id": 3, "title": "Họp trưa 15 phút — chốt kế hoạch giao dịch ngày 26/11",
+     "happened_at": "2026-11-26T12:00", "room": "meeting",
+     "participants": ["Yuling Pan", "Kathy", "Yumi", "LJ", "Kel", "Rich"],
+     "summary": "Yuling chủ trì; LJ/Kel báo cáo model và data; Kathy rà danh mục; Yumi cập nhật châu Á/vàng; Rich cập nhật châu Âu/crypto."},
+    {"id": 2, "title": "Chia sẻ ở phòng sinh hoạt — làm quen đội ngũ",
+     "happened_at": "2026-11-26T15:30", "room": "lounge",
+     "participants": ["Yuling Pan", "Kathy", "Yumi", "LJ", "Kel", "Rich"],
+     "summary": "6 thành viên giới thiệu background của nhau ở phòng sinh hoạt chung."}
+  ]
+}

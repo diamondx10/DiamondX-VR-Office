@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DiamondX VR Office — Văn phòng ảo 3D</title>
+<link rel="stylesheet" href="styles.css">
+<script type="importmap">
+{"imports": {"three": "https://unpkg.com/three@0.160.0/build/three.module.js"}}
+</script>
+</head>
+<body>
+<header><h1>DiamondX VR Office</h1><p>Văn phòng ảo 3D — toà cao ốc giả tưởng · 6 bàn · phòng họp lớn · phòng sinh hoạt chung</p></header>
+<main>
+  <section id="viewer"><canvas id="scene"></canvas>
+    <div id="views">
+      <button data-view="overview">Tổng quan</button>
+      <button data-view="meeting">Phòng họp</button>
+      <button data-view="trading">Tường trading</button>
+    </div>
+  </section>
+  <aside id="panel">
+    <h2>Thành viên</h2><div id="members"></div>
+    <h2>Khung chat — hội thoại được lưu lại</h2>
+    <div id="chat-log"></div>
+    <h2>Biên bản họp</h2><div id="meetings"></div>
+  </aside>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
